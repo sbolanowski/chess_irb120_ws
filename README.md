@@ -235,8 +235,10 @@ chess_irb120_ws/
 │   ├── hmi_dashboard.png                   # Next.js Web HMI live screenshot (32 pieces + Stockfish move)
 │   └── videos/
 │       ├── demo.gif                        # Animated vertical demo of autonomous robot execution
-│       ├── DEMO_abb_pick_n_place.mp4       # Vertical demo: single piece pick-and-place motion
-│       └── DEMO_abb_piece_to_cementery.mp4 # Vertical demo: 2-step capture (discard + piece move)
+│       ├── demo_pick_n_place.gif           # Animated preview: single pick-and-place motion
+│       ├── demo_capture_graveyard.gif      # Animated preview: 2-step capture (discard + move)
+│       ├── DEMO_abb_pick_n_place.mp4       # Full-HD vertical clip: single piece pick-and-place motion
+│       └── DEMO_abb_piece_to_cementery.mp4 # Full-HD vertical clip: 2-step capture (discard + piece move)
 ├── front/                                  # Web HMI Dashboard (Next.js 14 + React 18 + Tailwind + Docker)
 │   ├── Dockerfile                          # Production image based on node:20-alpine (:3000)
 │   ├── docker-compose.yml                  # Standalone front container config
@@ -315,8 +317,8 @@ flowchart TD
     end
 
     subgraph WIN["Windows Host + ABB Cell"]
-        WBRIDGE["windows_robot_bridge.py<br>TCP :5005 <-> RAPID :5020"]
-        ROBOT["ABB IRB 120 / RobotStudio<br>ABB_IRB120_SocketServer.mod"]
+        WBRIDGE["windows_robot_bridge.py<br/>TCP :5005 / RAPID :5020"]
+        ROBOT["ABB IRB 120 / RobotStudio<br/>ABB_IRB120_SocketServer.mod"]
     end
 
     NEXT <-->|"REST :8090 + MJPEG"| BRIDGE
@@ -357,8 +359,8 @@ sequenceDiagram
     participant ABB as ABB IRB 120 (RAPID)
     participant P as player_node
 
-    Note over Op,W: Turn 1 — Start & Calibration
-    Op->>W: Click "START" (or press [SPACE])
+    Note over Op,W: Turn 1 - Start and Calibration
+    Op->>W: Click START or press SPACE
     W->>B: /chess/raw_image
     B->>B: Lock 8-DOF homography + detect table ArUcos 60..63
     B-->>R: /chess/table_calibration (H_cam_to_robot)
@@ -367,18 +369,18 @@ sequenceDiagram
     S->>R: /chess/best_move (1 or 2 sub-motions)
 
     Note over R,ABB: Physical Execution on ABB IRB 120
-    R->>WIN: TCP :5005 — JSON with XYZ (mm) & piece heights
-    loop For each sub-motion (eliminate to discard if capture, then move)
-        WIN->>ABB: TCP :5020 — MOVE;x0;y0;h;xd;yd;h; (80 bytes)
-        ABB-->>WIN: DONE (4 bytes, robot back at Home)
+    R->>WIN: TCP :5005 - JSON with XYZ (mm) and piece heights
+    loop For each sub-motion (eliminate if capture, then move)
+        WIN->>ABB: TCP :5020 - 80-byte MOVE frame (x0, y0, h to xd, yd, h)
+        ABB-->>WIN: DONE (4-byte ACK, robot back at Home)
     end
-    WIN-->>R: {"status": "DONE", "success": true}
+    WIN-->>R: JSON status DONE (success=true)
     R->>P: /chess/robot_move_done
     R-->>S: /chess/robot_move_done
 
     Note over Op,P: Human Turn (White)
     Op->>Op: Makes physical move on the board
-    Op->>P: Click "HUMAN MOVE" (or press [SPACE])
+    Op->>P: Click HUMAN MOVE or press SPACE
     P->>W: /chess/capture_trigger (triggers Turn N+1)
 ```
 
@@ -439,9 +441,13 @@ The web dashboard in [`front/`](front) runs at **`http://localhost:3000`** with 
 
 In [`table_calibrator.py`](src/chess_irb120/chess_irb120/common/table_calibrator.py), four table fiducial markers (`DICT_4X4_100`, IDs **`60, 61, 62, 63`**) surround the play area within the ABB IRB 120 reach envelope ($R_{\max} = 580\text{ mm}$). Their centers are directly probed with the suction-cup TCP via the FlexPendant and saved in `.env`:
 
-$$s \begin{bmatrix} X_B \\ Y_B \\ 1 \end{bmatrix} = H_{\text{cam} \to \text{robot}} \begin{bmatrix} u \\ v \\ 1 \end{bmatrix}$$
+$$
+s \begin{bmatrix} X_B \\ Y_B \\ 1 \end{bmatrix} = H_{\text{cam} \to \text{robot}} \begin{bmatrix} u \\ v \\ 1 \end{bmatrix}
+$$
 
-$$X_{\text{robot}} = X_B + \Delta X_{\text{trim}}, \qquad Y_{\text{robot}} = Y_B + \Delta Y_{\text{trim}}, \qquad Z_{\text{robot}} = Z_{\text{table}} + \Delta z(h_{\text{piece}}) + \Delta Z_{\text{trim}}$$
+$$
+X_{\text{robot}} = X_B + \Delta X_{\text{trim}}, \qquad Y_{\text{robot}} = Y_B + \Delta Y_{\text{trim}}, \qquad Z_{\text{robot}} = Z_{\text{table}} + \Delta z(h_{\text{piece}}) + \Delta Z_{\text{trim}}
+$$
 
 - **Configured Piece Heights (`config.py` / `aruco_pieces_config.json`):** Pawn `133 mm`, Rook `139 mm`, Knight `143 mm`, Bishop `147 mm`, Queen `148 mm`, King `157 mm`.
 - **Live Fine-Tuning Offsets (`.env`):** `CALIBRATION_TRIM_X_MM`, `CALIBRATION_TRIM_Y_MM`, and `CALIBRATION_TRIM_Z_MM` compensate millimeter offsets at runtime without recalibrating.
@@ -540,9 +546,11 @@ The physical demos below were recorded on the real **ABB IRB 120** cell executin
       <p>Direct file: <a href="media/videos/DEMO_abb_pick_n_place.mp4"><code>media/videos/DEMO_abb_pick_n_place.mp4</code></a></p>
     </td>
     <td align="right" valign="middle" width="40%">
-      <video src="media/videos/DEMO_abb_pick_n_place.mp4" controls muted playsinline width="250">
-        <a href="media/videos/DEMO_abb_pick_n_place.mp4">Watch Pick &amp; Place Demo (MP4)</a>
-      </video>
+      <a href="media/videos/DEMO_abb_pick_n_place.mp4">
+        <img src="media/videos/demo_pick_n_place.gif" width="230" alt="ABB IRB 120 Pick and Place Demo" />
+      </a>
+      <br />
+      <sub><em>Click preview to open full MP4 clip.</em></sub>
     </td>
   </tr>
   <tr>
@@ -557,9 +565,11 @@ The physical demos below were recorded on the real **ABB IRB 120** cell executin
       <p>Direct file: <a href="media/videos/DEMO_abb_piece_to_cementery.mp4"><code>media/videos/DEMO_abb_piece_to_cementery.mp4</code></a></p>
     </td>
     <td align="right" valign="middle" width="40%">
-      <video src="media/videos/DEMO_abb_piece_to_cementery.mp4" controls muted playsinline width="250">
-        <a href="media/videos/DEMO_abb_piece_to_cementery.mp4">Watch Composite Capture Demo (MP4)</a>
-      </video>
+      <a href="media/videos/DEMO_abb_piece_to_cementery.mp4">
+        <img src="media/videos/demo_capture_graveyard.gif" width="230" alt="ABB IRB 120 Composite Capture to Graveyard Demo" />
+      </a>
+      <br />
+      <sub><em>Click preview to open full MP4 clip.</em></sub>
     </td>
   </tr>
 </table>
