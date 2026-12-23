@@ -1,0 +1,2299 @@
+{
+  "timestamp": "2026-12-23T10:34:21.834748",
+  "image_source": {
+    "path": "/Users/sam_bolanowski/Documents/UNI_ROBOTICS/ua_master_robotics/chess_irb120_ws/src/chess_irb120/test/img/test_2.jpg",
+    "filename": "test_2.jpg",
+    "resolution": [
+      4032,
+      3024
+    ]
+  },
+  "board_geometry": {
+    "corners_px": [
+      [
+        2954.3959960937495,
+        2280.114990234375
+      ],
+      [
+        1389.2835693359373,
+        2181.010986328125
+      ],
+      [
+        1462.4184570312498,
+        677.1658935546875
+      ],
+      [
+        2977.1579589843745,
+        651.3993530273436
+      ]
+    ],
+    "rotation_turns": 2,
+    "rectified_size_px": [
+      800,
+      800
+    ],
+    "square_size_px": 100,
+    "aruco_margin_squares": 0.6,
+    "nadir_px": [
+      477.1,
+      357.6
+    ],
+    "parallax_alpha": 0.1112
+  },
+  "occupancy": {
+    "total_occupied": 33,
+    "white_count": 16,
+    "black_count": 17,
+    "occupied_matrix": [
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ]
+    ],
+    "is_white_matrix": [
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    ],
+    "scores_matrix": [
+      [
+        0.9929999709129333,
+        0.9959999918937683,
+        1.0,
+        1.0,
+        1.0,
+        0.9620000123977661,
+        0.1379999965429306,
+        0.8489999771118164
+      ],
+      [
+        0.7950000166893005,
+        0.9760000109672546,
+        1.0,
+        0.9980000257492065,
+        1.0,
+        1.0,
+        0.9929999709129333,
+        0.9980000257492065
+      ],
+      [
+        0.953000009059906,
+        0.07199999690055847,
+        0.0,
+        0.0020000000949949026,
+        0.029999999329447746,
+        1.0,
+        0.0,
+        0.007000000216066837
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.9440000057220459
+      ],
+      [
+        0.9089999794960022,
+        0.9039999842643738,
+        0.953000009059906,
+        0.9900000095367432,
+        0.972000002861023,
+        0.9739999771118164,
+        0.9580000042915344,
+        0.9509999752044678
+      ],
+      [
+        0.9599999785423279,
+        0.9509999752044678,
+        0.9710000157356262,
+        0.9570000171661377,
+        0.8949999809265137,
+        0.9629999995231628,
+        0.11800000071525574,
+        0.8410000205039978
+      ]
+    ]
+  },
+  "aruco_detection": {
+    "detected_count": 32,
+    "markers": [
+      {
+        "aruco_id": 0,
+        "square": "b2",
+        "piece_color": "white",
+        "piece_type": "P",
+        "fen_symbol": "P",
+        "label": "White Pawn a",
+        "center_px": [
+          140.4,
+          691.36
+        ],
+        "base_center_px": [
+          177.84,
+          654.24
+        ],
+        "center_raw_px": [
+          2689.56,
+          867.51
+        ],
+        "base_center_raw_px": [
+          2613.41,
+          940.38
+        ],
+        "confidence": 1.0,
+        "orientation_deg": 176.73
+      },
+      {
+        "aruco_id": 1,
+        "square": "c2",
+        "piece_color": "white",
+        "piece_type": "P",
+        "fen_symbol": "P",
+        "label": "White Pawn b",
+        "center_px": [
+          241.02,
+          681.78
+        ],
+        "base_center_px": [
+          267.27,
+          645.73
+        ],
+        "center_raw_px": [
+          2490.0,
+          887.33
+        ],
+        "base_center_raw_px": [
+          2436.86,
+          957.36
+        ],
+        "confidence": 1.0,
+        "orientation_deg": -147.63
+      },
+      {
+        "aruco_id": 2,
+        "square": "f1",
+        "piece_color": "white",
+        "piece_type": "B",
+        "fen_symbol": "B",
+        "label": "White Bishop (c-side)",
+        "center_px": [
+          582.32,
+          811.05
+        ],
+        "base_center_px": [
+          570.62,
+          760.62
+        ],
+        "center_raw_px": [
+          1852.53,
+          650.06
+        ],
+        "base_center_raw_px": [
+          1870.24,
+          743.41
+        ],
+        "confidence": 1.0,
+        "orientation_deg": -47.33
+      },
+      {
+        "aruco_id": 3,
+        "square": "g2",
+        "piece_color": "white",
+        "piece_type": "P",
+        "fen_symbol": "P",
+        "label": "White Pawn d",
+        "center_px": [
+          678.07,
+          682.42
+        ],
+        "base_center_px": [
+          655.71,
+          646.29
+        ],
+        "center_raw_px": [
+          1669.03,
+          890.69
+        ],
+        "base_center_raw_px": [
+          1706.48,
+          957.76
+        ],
+        "confidence": 1.0,
+        "orientation_deg": 95.18
+      },
+      {
+        "aruco_id": 4,
+        "square": "e2",
+        "piece_color": "white",
+        "piece_type": "P",
+        "fen_symbol": "P",
+        "label": "White Pawn e",
+        "center_px": [
+          468.65,
+          680.75
+        ],
+        "base_center_px": [
+          469.59,
+          644.81
+        ],
+        "center_raw_px": [
+          2053.64,
+          891.69
+        ],
+        "base_center_raw_px": [
+          2049.5,
+          959.87
+        ],
+        "confidence": 1.0,
+        "orientation_deg": 89.91
+      },
+      {
+        "aruco_id": 5,
+        "square": "f2",
+        "piece_color": "white",
+        "piece_type": "P",
+        "fen_symbol": "P",
+        "label": "White Pawn f",
+        "center_px": [
+          568.01,
+          674.31
+        ],
+        "base_center_px": [
+          557.89,
+          639.09
+        ],
+        "center_raw_px": [
+          1868.7,
+          904.78
+        ],
+        "base_center_raw_px": [
+          1884.75,
+          970.97
+        ],
+        "confidence": 1.0,
+        "orientation_deg": -114.93
+      },
+      {
+        "aruco_id": 6,
+        "square": "h2",
+        "piece_color": "white",
+        "piece_type": "P",
+        "fen_symbol": "P",
+        "label": "White Pawn g",
+        "center_px": [
+          795.05,
+          682.43
+        ],
+        "base_center_px": [
+          759.69,
+          646.31
+        ],
+        "center_raw_px": [
+          1460.69,
+          891.81
+        ],
+        "base_center_raw_px": [
+          1520.05,
+          958.11
+        ],
+        "confidence": 1.0,
+        "orientation_deg": 63.23
+      },
+      {
+        "aruco_id": 7,
+        "square": "d2",
+        "piece_color": "white",
+        "piece_type": "P",
+        "fen_symbol": "P",
+        "label": "White Pawn h",
+        "center_px": [
+          350.68,
+          677.8
+        ],
+        "base_center_px": [
+          364.74,
+          642.19
+        ],
+        "center_raw_px": [
+          2277.16,
+          896.13
+        ],
+        "base_center_raw_px": [
+          2248.16,
+          964.53
+        ],
+        "confidence": 1.0,
+        "orientation_deg": -57.53
+      },
+      {
+        "aruco_id": 8,
+        "square": "a1",
+        "piece_color": "white",
+        "piece_type": "R",
+        "fen_symbol": "R",
+        "label": "White Rook (a-side)",
+        "center_px": [
+          25.4,
+          800.25
+        ],
+        "base_center_px": [
+          75.63,
+          751.03
+        ],
+        "center_raw_px": [
+          2925.32,
+          651.78
+        ],
+        "base_center_raw_px": [
+          2821.9,
+          749.62
+        ],
+        "confidence": 1.0,
+        "orientation_deg": 176.39
+      },
+      {
+        "aruco_id": 9,
+        "square": "h1",
+        "piece_color": "white",
+        "piece_type": "R",
+        "fen_symbol": "R",
+        "label": "White Rook (h-side)",
+        "center_px": [
+          801.67,
+          801.99
+        ],
+        "base_center_px": [
+          765.57,
+          752.57
+        ],
+        "center_raw_px": [
+          1459.66,
+          673.59
+        ],
+        "base_center_raw_px": [
+          1518.84,
+          762.77
+        ],
+        "confidence": 1.0,
+        "orientation_deg": -118.61
+      },
+      {
+        "aruco_id": 10,
+        "square": "h3",
+        "piece_color": "white",
+        "piece_type": "N",
+        "fen_symbol": "N",
+        "label": "White Knight (b-side)",
+        "center_px": [
+          792.09,
+          585.79
+        ],
+        "base_center_px": [
+          757.05,
+          560.41
+        ],
+        "center_raw_px": [
+          1457.3,
+          1070.0
+        ],
+        "base_center_raw_px": [
+          1517.26,
+          1117.43
+        ],
+        "confidence": 1.0,
+        "orientation_deg": 166.7
+      },
+      {
+        "aruco_id": 11,
+        "square": "b1",
+        "piece_color": "white",
+        "piece_type": "N",
+        "fen_symbol": "N",
+        "label": "White Knight (g-side)",
+        "center_px": [
+          135.12,
+          812.68
+        ],
+        "base_center_px": [
+          173.15,
+          762.07
+        ],
+        "center_raw_px": [
+          2704.9,
+          631.51
+        ],
+        "base_center_raw_px": [
+          2627.34,
+          730.63
+        ],
+        "confidence": 1.0,
+        "orientation_deg": 115.09
+      },
+      {
+        "aruco_id": 12,
+        "square": "a2",
+        "piece_color": "white",
+        "piece_type": "P",
+        "fen_symbol": "P",
+        "label": "White Pawn c",
+        "center_px": [
+          27.31,
+          686.56
+        ],
+        "base_center_px": [
+          77.33,
+          649.98
+        ],
+        "center_raw_px": [
+          2918.02,
+          875.52
+        ],
+        "base_center_raw_px": [
+          2814.99,
+          948.22
+        ],
+        "confidence": 1.0,
+        "orientation_deg": -103.01
+      },
+      {
+        "aruco_id": 13,
+        "square": "c1",
+        "piece_color": "white",
+        "piece_type": "B",
+        "fen_symbol": "B",
+        "label": "White Bishop (f-side)",
+        "center_px": [
+          246.46,
+          814.07
+        ],
+        "base_center_px": [
+          272.11,
+          763.31
+        ],
+        "center_raw_px": [
+          2485.76,
+          632.84
+        ],
+        "base_center_raw_px": [
+          2433.4,
+          730.84
+        ],
+        "confidence": 1.0,
+        "orientation_deg": 136.98
+      },
+      {
+        "aruco_id": 14,
+        "square": "e1",
+        "piece_color": "white",
+        "piece_type": "Q",
+        "fen_symbol": "Q",
+        "label": "White Queen",
+        "center_px": [
+          472.52,
+          821.98
+        ],
+        "base_center_px": [
+          473.03,
+          770.34
+        ],
+        "center_raw_px": [
+          2055.72,
+          625.95
+        ],
+        "base_center_raw_px": [
+          2051.38,
+          722.78
+        ],
+        "confidence": 1.0,
+        "orientation_deg": -172.69
+      },
+      {
+        "aruco_id": 15,
+        "square": "d1",
+        "piece_color": "white",
+        "piece_type": "K",
+        "fen_symbol": "K",
+        "label": "White King",
+        "center_px": [
+          358.87,
+          818.71
+        ],
+        "base_center_px": [
+          372.01,
+          767.43
+        ],
+        "center_raw_px": [
+          2269.57,
+          628.04
+        ],
+        "base_center_raw_px": [
+          2241.59,
+          725.6
+        ],
+        "confidence": 1.0,
+        "orientation_deg": -79.24
+      },
+      {
+        "aruco_id": 16,
+        "square": "h7",
+        "piece_color": "black",
+        "piece_type": "P",
+        "fen_symbol": "p",
+        "label": "Black Pawn a",
+        "center_px": [
+          795.14,
+          139.77
+        ],
+        "base_center_px": [
+          759.77,
+          163.99
+        ],
+        "center_raw_px": [
+          1411.16,
+          1911.28
+        ],
+        "base_center_raw_px": [
+          1477.15,
+          1867.72
+        ],
+        "confidence": 1.0,
+        "orientation_deg": -31.25
+      },
+      {
+        "aruco_id": 17,
+        "square": "f7",
+        "piece_color": "black",
+        "piece_type": "P",
+        "fen_symbol": "p",
+        "label": "Black Pawn b",
+        "center_px": [
+          565.03,
+          144.83
+        ],
+        "base_center_px": [
+          555.25,
+          168.49
+        ],
+        "center_raw_px": [
+          1834.5,
+          1922.0
+        ],
+        "base_center_raw_px": [
+          1854.69,
+          1876.37
+        ],
+        "confidence": 1.0,
+        "orientation_deg": 179.64
+      },
+      {
+        "aruco_id": 18,
+        "square": "c7",
+        "piece_color": "black",
+        "piece_type": "P",
+        "fen_symbol": "p",
+        "label": "Black Pawn c",
+        "center_px": [
+          243.99,
+          146.36
+        ],
+        "base_center_px": [
+          269.91,
+          169.85
+        ],
+        "center_raw_px": [
+          2457.51,
+          1948.98
+        ],
+        "base_center_raw_px": [
+          2406.97,
+          1898.96
+        ],
+        "confidence": 1.0,
+        "orientation_deg": 129.31
+      },
+      {
+        "aruco_id": 19,
+        "square": "b7",
+        "piece_color": "black",
+        "piece_type": "P",
+        "fen_symbol": "p",
+        "label": "Black Pawn d",
+        "center_px": [
+          141.61,
+          134.18
+        ],
+        "base_center_px": [
+          178.92,
+          159.03
+        ],
+        "center_raw_px": [
+          2664.23,
+          1983.97
+        ],
+        "base_center_raw_px": [
+          2589.3,
+          1929.42
+        ],
+        "confidence": 1.0,
+        "orientation_deg": -177.76
+      },
+      {
+        "aruco_id": 20,
+        "square": "g7",
+        "piece_color": "black",
+        "piece_type": "P",
+        "fen_symbol": "p",
+        "label": "Black Pawn e",
+        "center_px": [
+          680.97,
+          144.5
+        ],
+        "base_center_px": [
+          658.29,
+          168.2
+        ],
+        "center_raw_px": [
+          1619.05,
+          1912.23
+        ],
+        "base_center_raw_px": [
+          1662.78,
+          1868.14
+        ],
+        "confidence": 1.0,
+        "orientation_deg": -118.53
+      },
+      {
+        "aruco_id": 21,
+        "square": "a6",
+        "piece_color": "black",
+        "piece_type": "P",
+        "fen_symbol": "p",
+        "label": "Black Pawn f",
+        "center_px": [
+          26.59,
+          254.98
+        ],
+        "base_center_px": [
+          76.69,
+          266.4
+        ],
+        "center_raw_px": [
+          2906.26,
+          1745.9
+        ],
+        "base_center_raw_px": [
+          2802.78,
+          1718.71
+        ],
+        "confidence": 0.98,
+        "orientation_deg": 77.21
+      },
+      {
+        "aruco_id": 22,
+        "square": "d7",
+        "piece_color": "black",
+        "piece_type": "P",
+        "fen_symbol": "p",
+        "label": "Black Pawn g",
+        "center_px": [
+          348.74,
+          142.88
+        ],
+        "base_center_px": [
+          363.01,
+          166.76
+        ],
+        "center_raw_px": [
+          2249.65,
+          1945.97
+        ],
+        "base_center_raw_px": [
+          2223.15,
+          1896.75
+        ],
+        "confidence": 1.0,
+        "orientation_deg": 38.33
+      },
+      {
+        "aruco_id": 23,
+        "square": "e7",
+        "piece_color": "black",
+        "piece_type": "P",
+        "fen_symbol": "p",
+        "label": "Black Pawn h",
+        "center_px": [
+          455.29,
+          137.36
+        ],
+        "base_center_px": [
+          457.71,
+          161.85
+        ],
+        "center_raw_px": [
+          2042.46,
+          1946.92
+        ],
+        "base_center_raw_px": [
+          2039.49,
+          1898.04
+        ],
+        "confidence": 1.0,
+        "orientation_deg": -123.23
+      },
+      {
+        "aruco_id": 24,
+        "square": "a8",
+        "piece_color": "black",
+        "piece_type": "R",
+        "fen_symbol": "r",
+        "label": "Black Rook (a-side)",
+        "center_px": [
+          17.53,
+          20.99
+        ],
+        "base_center_px": [
+          68.63,
+          58.43
+        ],
+        "center_raw_px": [
+          2917.96,
+          2233.56
+        ],
+        "base_center_raw_px": [
+          2812.03,
+          2148.82
+        ],
+        "confidence": 1.0,
+        "orientation_deg": -15.52
+      },
+      {
+        "aruco_id": 25,
+        "square": "h8",
+        "piece_color": "black",
+        "piece_type": "R",
+        "fen_symbol": "r",
+        "label": "Black Rook (h-side)",
+        "center_px": [
+          807.04,
+          17.88
+        ],
+        "base_center_px": [
+          770.34,
+          55.66
+        ],
+        "center_raw_px": [
+          1378.29,
+          2145.48
+        ],
+        "base_center_raw_px": [
+          1448.12,
+          2076.11
+        ],
+        "confidence": 1.0,
+        "orientation_deg": -92.75
+      },
+      {
+        "aruco_id": 26,
+        "square": "f6",
+        "piece_color": "black",
+        "piece_type": "N",
+        "fen_symbol": "n",
+        "label": "Black Knight (b-side)",
+        "center_px": [
+          567.3,
+          252.61
+        ],
+        "base_center_px": [
+          557.27,
+          264.29
+        ],
+        "center_raw_px": [
+          1838.48,
+          1710.96
+        ],
+        "base_center_raw_px": [
+          1858.15,
+          1688.92
+        ],
+        "confidence": 1.0,
+        "orientation_deg": 133.97
+      },
+      {
+        "aruco_id": 27,
+        "square": "b8",
+        "piece_color": "black",
+        "piece_type": "N",
+        "fen_symbol": "n",
+        "label": "Black Knight (g-side)",
+        "center_px": [
+          132.42,
+          16.15
+        ],
+        "base_center_px": [
+          170.75,
+          54.12
+        ],
+        "center_raw_px": [
+          2678.17,
+          2228.98
+        ],
+        "base_center_raw_px": [
+          2601.2,
+          2145.63
+        ],
+        "confidence": 1.0,
+        "orientation_deg": -53.68
+      },
+      {
+        "aruco_id": 28,
+        "square": "c8",
+        "piece_color": "black",
+        "piece_type": "B",
+        "fen_symbol": "b",
+        "label": "Black Bishop (c-side)",
+        "center_px": [
+          248.1,
+          19.15
+        ],
+        "base_center_px": [
+          273.56,
+          56.79
+        ],
+        "center_raw_px": [
+          2442.71,
+          2208.31
+        ],
+        "base_center_raw_px": [
+          2393.63,
+          2128.22
+        ],
+        "confidence": 1.0,
+        "orientation_deg": -36.04
+      },
+      {
+        "aruco_id": 29,
+        "square": "f8",
+        "piece_color": "black",
+        "piece_type": "B",
+        "fen_symbol": "b",
+        "label": "Black Bishop (f-side)",
+        "center_px": [
+          583.88,
+          33.5
+        ],
+        "base_center_px": [
+          572.0,
+          69.54
+        ],
+        "center_raw_px": [
+          1790.42,
+          2139.78
+        ],
+        "base_center_raw_px": [
+          1815.59,
+          2069.73
+        ],
+        "confidence": 1.0,
+        "orientation_deg": 101.5
+      },
+      {
+        "aruco_id": 30,
+        "square": "e8",
+        "piece_color": "black",
+        "piece_type": "Q",
+        "fen_symbol": "q",
+        "label": "Black Queen",
+        "center_px": [
+          461.81,
+          22.15
+        ],
+        "base_center_px": [
+          463.5,
+          59.45
+        ],
+        "center_raw_px": [
+          2021.98,
+          2176.47
+        ],
+        "base_center_raw_px": [
+          2021.31,
+          2101.49
+        ],
+        "confidence": 1.0,
+        "orientation_deg": 33.95
+      },
+      {
+        "aruco_id": 31,
+        "square": "d8",
+        "piece_color": "black",
+        "piece_type": "K",
+        "fen_symbol": "k",
+        "label": "Black King",
+        "center_px": [
+          353.27,
+          8.53
+        ],
+        "base_center_px": [
+          367.04,
+          47.35
+        ],
+        "center_raw_px": [
+          2232.64,
+          2217.03
+        ],
+        "base_center_raw_px": [
+          2207.95,
+          2136.67
+        ],
+        "confidence": 1.0,
+        "orientation_deg": 30.93
+      }
+    ],
+    "aruco_id_grid": [
+      [
+        24,
+        27,
+        28,
+        31,
+        30,
+        29,
+        null,
+        25
+      ],
+      [
+        null,
+        19,
+        18,
+        22,
+        23,
+        17,
+        20,
+        16
+      ],
+      [
+        21,
+        null,
+        null,
+        null,
+        null,
+        26,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        10
+      ],
+      [
+        12,
+        0,
+        1,
+        7,
+        4,
+        5,
+        3,
+        6
+      ],
+      [
+        8,
+        11,
+        13,
+        15,
+        14,
+        2,
+        null,
+        9
+      ]
+    ]
+  },
+  "board_state": {
+    "fen": "rnbkqb1r/1ppppppp/p4n2/8/8/7N/PPPPPPPP/RNBKQB1R w - - 0 1",
+    "piece_grid": [
+      [
+        "r",
+        "n",
+        "b",
+        "k",
+        "q",
+        "b",
+        ".",
+        "r"
+      ],
+      [
+        ".",
+        "p",
+        "p",
+        "p",
+        "p",
+        "p",
+        "p",
+        "p"
+      ],
+      [
+        "p",
+        ".",
+        ".",
+        ".",
+        ".",
+        "n",
+        ".",
+        "."
+      ],
+      [
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        "."
+      ],
+      [
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        "."
+      ],
+      [
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        "N"
+      ],
+      [
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      [
+        "R",
+        "N",
+        "B",
+        "K",
+        "Q",
+        "B",
+        ".",
+        "R"
+      ]
+    ],
+    "squares": {
+      "b2": {
+        "aruco_id": 0,
+        "color": "white",
+        "piece_type": "P",
+        "fen_symbol": "P",
+        "label": "White Pawn a",
+        "glyph": "\u2659",
+        "start_square": "a2",
+        "height_mm": 133.0,
+        "center_px": [
+          140.4,
+          691.4
+        ],
+        "base_center_px": [
+          177.8,
+          654.2
+        ],
+        "center_raw_px": [
+          2689.56,
+          867.51
+        ],
+        "base_center_raw_px": [
+          2613.41,
+          940.38
+        ],
+        "square_center_raw_px": [
+          2668.71,
+          948.53
+        ],
+        "confidence": 1.0
+      },
+      "c2": {
+        "aruco_id": 1,
+        "color": "white",
+        "piece_type": "P",
+        "fen_symbol": "P",
+        "label": "White Pawn b",
+        "glyph": "\u2659",
+        "start_square": "b2",
+        "height_mm": 133.0,
+        "center_px": [
+          241.0,
+          681.8
+        ],
+        "base_center_px": [
+          267.3,
+          645.7
+        ],
+        "center_raw_px": [
+          2490.0,
+          887.33
+        ],
+        "base_center_raw_px": [
+          2436.86,
+          957.36
+        ],
+        "square_center_raw_px": [
+          2470.85,
+          949.01
+        ],
+        "confidence": 1.0
+      },
+      "f1": {
+        "aruco_id": 2,
+        "color": "white",
+        "piece_type": "B",
+        "fen_symbol": "B",
+        "label": "White Bishop (c-side)",
+        "glyph": "\u2657",
+        "start_square": "c1",
+        "height_mm": 147.0,
+        "center_px": [
+          582.3,
+          811.0
+        ],
+        "base_center_px": [
+          570.6,
+          760.6
+        ],
+        "center_raw_px": [
+          1852.53,
+          650.06
+        ],
+        "base_center_raw_px": [
+          1870.24,
+          743.41
+        ],
+        "square_center_raw_px": [
+          1907.33,
+          762.75
+        ],
+        "confidence": 1.0
+      },
+      "g2": {
+        "aruco_id": 3,
+        "color": "white",
+        "piece_type": "P",
+        "fen_symbol": "P",
+        "label": "White Pawn d",
+        "glyph": "\u2659",
+        "start_square": "d2",
+        "height_mm": 133.0,
+        "center_px": [
+          678.1,
+          682.4
+        ],
+        "base_center_px": [
+          655.7,
+          646.3
+        ],
+        "center_raw_px": [
+          1669.03,
+          890.69
+        ],
+        "base_center_raw_px": [
+          1706.48,
+          957.76
+        ],
+        "square_center_raw_px": [
+          1717.13,
+          950.82
+        ],
+        "confidence": 1.0
+      },
+      "e2": {
+        "aruco_id": 4,
+        "color": "white",
+        "piece_type": "P",
+        "fen_symbol": "P",
+        "label": "White Pawn e",
+        "glyph": "\u2659",
+        "start_square": "e2",
+        "height_mm": 133.0,
+        "center_px": [
+          468.7,
+          680.8
+        ],
+        "base_center_px": [
+          469.6,
+          644.8
+        ],
+        "center_raw_px": [
+          2053.64,
+          891.69
+        ],
+        "base_center_raw_px": [
+          2049.5,
+          959.87
+        ],
+        "square_center_raw_px": [
+          2086.67,
+          949.93
+        ],
+        "confidence": 1.0
+      },
+      "f2": {
+        "aruco_id": 5,
+        "color": "white",
+        "piece_type": "P",
+        "fen_symbol": "P",
+        "label": "White Pawn f",
+        "glyph": "\u2659",
+        "start_square": "f2",
+        "height_mm": 133.0,
+        "center_px": [
+          568.0,
+          674.3
+        ],
+        "base_center_px": [
+          557.9,
+          639.1
+        ],
+        "center_raw_px": [
+          1868.7,
+          904.78
+        ],
+        "base_center_raw_px": [
+          1884.75,
+          970.97
+        ],
+        "square_center_raw_px": [
+          1900.13,
+          950.38
+        ],
+        "confidence": 1.0
+      },
+      "h2": {
+        "aruco_id": 6,
+        "color": "white",
+        "piece_type": "P",
+        "fen_symbol": "P",
+        "label": "White Pawn g",
+        "glyph": "\u2659",
+        "start_square": "g2",
+        "height_mm": 133.0,
+        "center_px": [
+          795.1,
+          682.4
+        ],
+        "base_center_px": [
+          759.7,
+          646.3
+        ],
+        "center_raw_px": [
+          1460.69,
+          891.81
+        ],
+        "base_center_raw_px": [
+          1520.05,
+          958.11
+        ],
+        "square_center_raw_px": [
+          1537.59,
+          951.25
+        ],
+        "confidence": 1.0
+      },
+      "d2": {
+        "aruco_id": 7,
+        "color": "white",
+        "piece_type": "P",
+        "fen_symbol": "P",
+        "label": "White Pawn h",
+        "glyph": "\u2659",
+        "start_square": "h2",
+        "height_mm": 133.0,
+        "center_px": [
+          350.7,
+          677.8
+        ],
+        "base_center_px": [
+          364.7,
+          642.2
+        ],
+        "center_raw_px": [
+          2277.16,
+          896.13
+        ],
+        "base_center_raw_px": [
+          2248.16,
+          964.53
+        ],
+        "square_center_raw_px": [
+          2276.88,
+          949.48
+        ],
+        "confidence": 1.0
+      },
+      "a1": {
+        "aruco_id": 8,
+        "color": "white",
+        "piece_type": "R",
+        "fen_symbol": "R",
+        "label": "White Rook (a-side)",
+        "glyph": "\u2656",
+        "start_square": "a1",
+        "height_mm": 139.0,
+        "center_px": [
+          25.4,
+          800.3
+        ],
+        "base_center_px": [
+          75.6,
+          751.0
+        ],
+        "center_raw_px": [
+          2925.32,
+          651.78
+        ],
+        "base_center_raw_px": [
+          2821.9,
+          749.62
+        ],
+        "square_center_raw_px": [
+          2873.77,
+          751.0
+        ],
+        "confidence": 1.0
+      },
+      "h1": {
+        "aruco_id": 9,
+        "color": "white",
+        "piece_type": "R",
+        "fen_symbol": "R",
+        "label": "White Rook (h-side)",
+        "glyph": "\u2656",
+        "start_square": "h1",
+        "height_mm": 139.0,
+        "center_px": [
+          801.7,
+          802.0
+        ],
+        "base_center_px": [
+          765.6,
+          752.6
+        ],
+        "center_raw_px": [
+          1459.66,
+          673.59
+        ],
+        "base_center_raw_px": [
+          1518.84,
+          762.77
+        ],
+        "square_center_raw_px": [
+          1546.17,
+          767.15
+        ],
+        "confidence": 1.0
+      },
+      "h3": {
+        "aruco_id": 10,
+        "color": "white",
+        "piece_type": "N",
+        "fen_symbol": "N",
+        "label": "White Knight (b-side)",
+        "glyph": "\u2658",
+        "start_square": "b1",
+        "height_mm": 143.0,
+        "center_px": [
+          792.1,
+          585.8
+        ],
+        "base_center_px": [
+          757.1,
+          560.4
+        ],
+        "center_raw_px": [
+          1457.3,
+          1070.0
+        ],
+        "base_center_raw_px": [
+          1517.26,
+          1117.43
+        ],
+        "square_center_raw_px": [
+          1528.93,
+          1136.92
+        ],
+        "confidence": 1.0
+      },
+      "b1": {
+        "aruco_id": 11,
+        "color": "white",
+        "piece_type": "N",
+        "fen_symbol": "N",
+        "label": "White Knight (g-side)",
+        "glyph": "\u2658",
+        "start_square": "g1",
+        "height_mm": 143.0,
+        "center_px": [
+          135.1,
+          812.7
+        ],
+        "base_center_px": [
+          173.1,
+          762.1
+        ],
+        "center_raw_px": [
+          2704.9,
+          631.51
+        ],
+        "base_center_raw_px": [
+          2627.34,
+          730.63
+        ],
+        "square_center_raw_px": [
+          2672.78,
+          753.44
+        ],
+        "confidence": 1.0
+      },
+      "a2": {
+        "aruco_id": 12,
+        "color": "white",
+        "piece_type": "P",
+        "fen_symbol": "P",
+        "label": "White Pawn c",
+        "glyph": "\u2659",
+        "start_square": "c2",
+        "height_mm": 133.0,
+        "center_px": [
+          27.3,
+          686.6
+        ],
+        "base_center_px": [
+          77.3,
+          650.0
+        ],
+        "center_raw_px": [
+          2918.02,
+          875.52
+        ],
+        "base_center_raw_px": [
+          2814.99,
+          948.22
+        ],
+        "square_center_raw_px": [
+          2870.55,
+          948.05
+        ],
+        "confidence": 1.0
+      },
+      "c1": {
+        "aruco_id": 13,
+        "color": "white",
+        "piece_type": "B",
+        "fen_symbol": "B",
+        "label": "White Bishop (f-side)",
+        "glyph": "\u2657",
+        "start_square": "f1",
+        "height_mm": 147.0,
+        "center_px": [
+          246.5,
+          814.1
+        ],
+        "base_center_px": [
+          272.1,
+          763.3
+        ],
+        "center_raw_px": [
+          2485.76,
+          632.84
+        ],
+        "base_center_raw_px": [
+          2433.4,
+          730.84
+        ],
+        "square_center_raw_px": [
+          2475.76,
+          755.84
+        ],
+        "confidence": 1.0
+      },
+      "e1": {
+        "aruco_id": 14,
+        "color": "white",
+        "piece_type": "Q",
+        "fen_symbol": "Q",
+        "label": "White Queen",
+        "glyph": "\u2655",
+        "start_square": "d1",
+        "height_mm": 148.0,
+        "center_px": [
+          472.5,
+          822.0
+        ],
+        "base_center_px": [
+          473.0,
+          770.3
+        ],
+        "center_raw_px": [
+          2055.72,
+          625.95
+        ],
+        "base_center_raw_px": [
+          2051.38,
+          722.78
+        ],
+        "square_center_raw_px": [
+          2093.14,
+          760.49
+        ],
+        "confidence": 1.0
+      },
+      "d1": {
+        "aruco_id": 15,
+        "color": "white",
+        "piece_type": "K",
+        "fen_symbol": "K",
+        "label": "White King",
+        "glyph": "\u2654",
+        "start_square": "e1",
+        "height_mm": 157.0,
+        "center_px": [
+          358.9,
+          818.7
+        ],
+        "base_center_px": [
+          372.0,
+          767.4
+        ],
+        "center_raw_px": [
+          2269.57,
+          628.04
+        ],
+        "base_center_raw_px": [
+          2241.59,
+          725.6
+        ],
+        "square_center_raw_px": [
+          2282.58,
+          758.19
+        ],
+        "confidence": 1.0
+      },
+      "h7": {
+        "aruco_id": 16,
+        "color": "black",
+        "piece_type": "P",
+        "fen_symbol": "p",
+        "label": "Black Pawn a",
+        "glyph": "\u265f",
+        "start_square": "a7",
+        "height_mm": 133.0,
+        "center_px": [
+          795.1,
+          139.8
+        ],
+        "base_center_px": [
+          759.8,
+          164.0
+        ],
+        "center_raw_px": [
+          1411.16,
+          1911.28
+        ],
+        "base_center_raw_px": [
+          1477.15,
+          1867.72
+        ],
+        "square_center_raw_px": [
+          1493.57,
+          1895.52
+        ],
+        "confidence": 1.0
+      },
+      "f7": {
+        "aruco_id": 17,
+        "color": "black",
+        "piece_type": "P",
+        "fen_symbol": "p",
+        "label": "Black Pawn b",
+        "glyph": "\u265f",
+        "start_square": "b7",
+        "height_mm": 133.0,
+        "center_px": [
+          565.0,
+          144.8
+        ],
+        "base_center_px": [
+          555.2,
+          168.5
+        ],
+        "center_raw_px": [
+          1834.5,
+          1922.0
+        ],
+        "base_center_raw_px": [
+          1854.69,
+          1876.37
+        ],
+        "square_center_raw_px": [
+          1863.18,
+          1913.18
+        ],
+        "confidence": 1.0
+      },
+      "c7": {
+        "aruco_id": 18,
+        "color": "black",
+        "piece_type": "P",
+        "fen_symbol": "p",
+        "label": "Black Pawn c",
+        "glyph": "\u265f",
+        "start_square": "c7",
+        "height_mm": 133.0,
+        "center_px": [
+          244.0,
+          146.4
+        ],
+        "base_center_px": [
+          269.9,
+          169.9
+        ],
+        "center_raw_px": [
+          2457.51,
+          1948.98
+        ],
+        "base_center_raw_px": [
+          2406.97,
+          1898.96
+        ],
+        "square_center_raw_px": [
+          2445.66,
+          1941.02
+        ],
+        "confidence": 1.0
+      },
+      "b7": {
+        "aruco_id": 19,
+        "color": "black",
+        "piece_type": "P",
+        "fen_symbol": "p",
+        "label": "Black Pawn d",
+        "glyph": "\u265f",
+        "start_square": "d7",
+        "height_mm": 133.0,
+        "center_px": [
+          141.6,
+          134.2
+        ],
+        "base_center_px": [
+          178.9,
+          159.0
+        ],
+        "center_raw_px": [
+          2664.23,
+          1983.97
+        ],
+        "base_center_raw_px": [
+          2589.3,
+          1929.42
+        ],
+        "square_center_raw_px": [
+          2647.76,
+          1950.68
+        ],
+        "confidence": 1.0
+      },
+      "g7": {
+        "aruco_id": 20,
+        "color": "black",
+        "piece_type": "P",
+        "fen_symbol": "p",
+        "label": "Black Pawn e",
+        "glyph": "\u265f",
+        "start_square": "e7",
+        "height_mm": 133.0,
+        "center_px": [
+          681.0,
+          144.5
+        ],
+        "base_center_px": [
+          658.3,
+          168.2
+        ],
+        "center_raw_px": [
+          1619.05,
+          1912.23
+        ],
+        "base_center_raw_px": [
+          1662.78,
+          1868.14
+        ],
+        "square_center_raw_px": [
+          1676.57,
+          1904.26
+        ],
+        "confidence": 1.0
+      },
+      "a6": {
+        "aruco_id": 21,
+        "color": "black",
+        "piece_type": "P",
+        "fen_symbol": "p",
+        "label": "Black Pawn f",
+        "glyph": "\u265f",
+        "start_square": "f7",
+        "height_mm": 133.0,
+        "center_px": [
+          26.6,
+          255.0
+        ],
+        "base_center_px": [
+          76.7,
+          266.4
+        ],
+        "center_raw_px": [
+          2906.26,
+          1745.9
+        ],
+        "base_center_raw_px": [
+          2802.78,
+          1718.71
+        ],
+        "square_center_raw_px": [
+          2857.41,
+          1754.32
+        ],
+        "confidence": 0.98
+      },
+      "d7": {
+        "aruco_id": 22,
+        "color": "black",
+        "piece_type": "P",
+        "fen_symbol": "p",
+        "label": "Black Pawn g",
+        "glyph": "\u265f",
+        "start_square": "g7",
+        "height_mm": 133.0,
+        "center_px": [
+          348.7,
+          142.9
+        ],
+        "base_center_px": [
+          363.0,
+          166.8
+        ],
+        "center_raw_px": [
+          2249.65,
+          1945.97
+        ],
+        "base_center_raw_px": [
+          2223.15,
+          1896.75
+        ],
+        "square_center_raw_px": [
+          2247.61,
+          1931.55
+        ],
+        "confidence": 1.0
+      },
+      "e7": {
+        "aruco_id": 23,
+        "color": "black",
+        "piece_type": "P",
+        "fen_symbol": "p",
+        "label": "Black Pawn h",
+        "glyph": "\u265f",
+        "start_square": "h7",
+        "height_mm": 133.0,
+        "center_px": [
+          455.3,
+          137.4
+        ],
+        "base_center_px": [
+          457.7,
+          161.9
+        ],
+        "center_raw_px": [
+          2042.46,
+          1946.92
+        ],
+        "base_center_raw_px": [
+          2039.49,
+          1898.04
+        ],
+        "square_center_raw_px": [
+          2053.49,
+          1922.28
+        ],
+        "confidence": 1.0
+      },
+      "a8": {
+        "aruco_id": 24,
+        "color": "black",
+        "piece_type": "R",
+        "fen_symbol": "r",
+        "label": "Black Rook (a-side)",
+        "glyph": "\u265c",
+        "start_square": "a8",
+        "height_mm": 139.0,
+        "center_px": [
+          17.5,
+          21.0
+        ],
+        "base_center_px": [
+          68.6,
+          58.4
+        ],
+        "center_raw_px": [
+          2917.96,
+          2233.56
+        ],
+        "base_center_raw_px": [
+          2812.03,
+          2148.82
+        ],
+        "square_center_raw_px": [
+          2850.65,
+          2168.65
+        ],
+        "confidence": 1.0
+      },
+      "h8": {
+        "aruco_id": 25,
+        "color": "black",
+        "piece_type": "R",
+        "fen_symbol": "r",
+        "label": "Black Rook (h-side)",
+        "glyph": "\u265c",
+        "start_square": "h8",
+        "height_mm": 139.0,
+        "center_px": [
+          807.0,
+          17.9
+        ],
+        "base_center_px": [
+          770.3,
+          55.7
+        ],
+        "center_raw_px": [
+          1378.29,
+          2145.48
+        ],
+        "base_center_raw_px": [
+          1448.12,
+          2076.11
+        ],
+        "square_center_raw_px": [
+          1484.53,
+          2089.26
+        ],
+        "confidence": 1.0
+      },
+      "f6": {
+        "aruco_id": 26,
+        "color": "black",
+        "piece_type": "N",
+        "fen_symbol": "n",
+        "label": "Black Knight (b-side)",
+        "glyph": "\u265e",
+        "start_square": "b8",
+        "height_mm": 143.0,
+        "center_px": [
+          567.3,
+          252.6
+        ],
+        "base_center_px": [
+          557.3,
+          264.3
+        ],
+        "center_raw_px": [
+          1838.48,
+          1710.96
+        ],
+        "base_center_raw_px": [
+          1858.15,
+          1688.92
+        ],
+        "square_center_raw_px": [
+          1870.7,
+          1717.26
+        ],
+        "confidence": 1.0
+      },
+      "b8": {
+        "aruco_id": 27,
+        "color": "black",
+        "piece_type": "N",
+        "fen_symbol": "n",
+        "label": "Black Knight (g-side)",
+        "glyph": "\u265e",
+        "start_square": "g8",
+        "height_mm": 143.0,
+        "center_px": [
+          132.4,
+          16.2
+        ],
+        "base_center_px": [
+          170.7,
+          54.1
+        ],
+        "center_raw_px": [
+          2678.17,
+          2228.98
+        ],
+        "base_center_raw_px": [
+          2601.2,
+          2145.63
+        ],
+        "square_center_raw_px": [
+          2643.46,
+          2156.61
+        ],
+        "confidence": 1.0
+      },
+      "c8": {
+        "aruco_id": 28,
+        "color": "black",
+        "piece_type": "B",
+        "fen_symbol": "b",
+        "label": "Black Bishop (c-side)",
+        "glyph": "\u265d",
+        "start_square": "c8",
+        "height_mm": 147.0,
+        "center_px": [
+          248.1,
+          19.1
+        ],
+        "base_center_px": [
+          273.6,
+          56.8
+        ],
+        "center_raw_px": [
+          2442.71,
+          2208.31
+        ],
+        "base_center_raw_px": [
+          2393.63,
+          2128.22
+        ],
+        "square_center_raw_px": [
+          2440.49,
+          2144.82
+        ],
+        "confidence": 1.0
+      },
+      "f8": {
+        "aruco_id": 29,
+        "color": "black",
+        "piece_type": "B",
+        "fen_symbol": "b",
+        "label": "Black Bishop (f-side)",
+        "glyph": "\u265d",
+        "start_square": "f8",
+        "height_mm": 147.0,
+        "center_px": [
+          583.9,
+          33.5
+        ],
+        "base_center_px": [
+          572.0,
+          69.5
+        ],
+        "center_raw_px": [
+          1790.42,
+          2139.78
+        ],
+        "base_center_raw_px": [
+          1815.59,
+          2069.73
+        ],
+        "square_center_raw_px": [
+          1855.59,
+          2110.82
+        ],
+        "confidence": 1.0
+      },
+      "e8": {
+        "aruco_id": 30,
+        "color": "black",
+        "piece_type": "Q",
+        "fen_symbol": "q",
+        "label": "Black Queen",
+        "glyph": "\u265b",
+        "start_square": "d8",
+        "height_mm": 148.0,
+        "center_px": [
+          461.8,
+          22.1
+        ],
+        "base_center_px": [
+          463.5,
+          59.5
+        ],
+        "center_raw_px": [
+          2021.98,
+          2176.47
+        ],
+        "base_center_raw_px": [
+          2021.31,
+          2101.49
+        ],
+        "square_center_raw_px": [
+          2046.67,
+          2121.93
+        ],
+        "confidence": 1.0
+      },
+      "d8": {
+        "aruco_id": 31,
+        "color": "black",
+        "piece_type": "K",
+        "fen_symbol": "k",
+        "label": "Black King",
+        "glyph": "\u265a",
+        "start_square": "e8",
+        "height_mm": 157.0,
+        "center_px": [
+          353.3,
+          8.5
+        ],
+        "base_center_px": [
+          367.0,
+          47.4
+        ],
+        "center_raw_px": [
+          2232.64,
+          2217.03
+        ],
+        "base_center_raw_px": [
+          2207.95,
+          2136.67
+        ],
+        "square_center_raw_px": [
+          2241.6,
+          2133.26
+        ],
+        "confidence": 1.0
+      }
+    }
+  },
+  "generated_files": {
+    "rectified_clean": "/Users/sam_bolanowski/Documents/UNI_ROBOTICS/ua_master_robotics/chess_irb120_ws/src/chess_irb120/test/results/test_2/rectified_board_800x800_clean.png",
+    "rectified_annotated": "/Users/sam_bolanowski/Documents/UNI_ROBOTICS/ua_master_robotics/chess_irb120_ws/src/chess_irb120/test/results/test_2/rectified_board_800x800_occupancy.png",
+    "padded_aruco_offset": "/Users/sam_bolanowski/Documents/UNI_ROBOTICS/ua_master_robotics/chess_irb120_ws/src/chess_irb120/test/results/test_2/padded_aruco_offset.png",
+    "dashboard": "/Users/sam_bolanowski/Documents/UNI_ROBOTICS/ua_master_robotics/chess_irb120_ws/src/chess_irb120/test/results/test_2/board_dashboard.png",
+    "aruco_dashboard": "/Users/sam_bolanowski/Documents/UNI_ROBOTICS/ua_master_robotics/chess_irb120_ws/src/chess_irb120/test/results/test_2/aruco_dashboard.png"
+  }
+}

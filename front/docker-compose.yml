@@ -1,0 +1,14 @@
+services:
+  chess-front:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: chess-irb120-front
+    ports:
+      - "${FRONTEND_PORT:-3000}:3000"
+    environment:
+      - NEXT_PUBLIC_BRIDGE_URL=${NEXT_PUBLIC_BRIDGE_URL:-http://localhost:8090}
+      - NEXT_PUBLIC_WEBCAM_IP_URL=${WEBCAM_IP_URL:-http://172.27.184.222:8080/video}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped

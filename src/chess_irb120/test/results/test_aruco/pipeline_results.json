@@ -1,0 +1,703 @@
+{
+  "timestamp": "2026-12-23T10:34:21.008308",
+  "image_source": {
+    "path": "/Users/sam_bolanowski/Documents/UNI_ROBOTICS/ua_master_robotics/chess_irb120_ws/src/chess_irb120/test/img/test_aruco.jpg",
+    "filename": "test_aruco.jpg",
+    "resolution": [
+      1600,
+      900
+    ]
+  },
+  "board_geometry": {
+    "corners_px": [
+      [
+        532.7115918617642,
+        395.5525681406397
+      ],
+      [
+        826.6618696008597,
+        410.80979472253813
+      ],
+      [
+        813.2666752697854,
+        715.2113266142856
+      ],
+      [
+        509.0138039878529,
+        701.4469083148053
+      ]
+    ],
+    "rotation_turns": 0,
+    "rectified_size_px": [
+      800,
+      800
+    ],
+    "square_size_px": 100,
+    "aruco_margin_squares": 0.6,
+    "nadir_px": [
+      732.2,
+      109.5
+    ],
+    "parallax_alpha": 0.0546
+  },
+  "occupancy": {
+    "total_occupied": 4,
+    "white_count": 2,
+    "black_count": 2,
+    "occupied_matrix": [
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      [
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    ],
+    "is_white_matrix": [
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    ],
+    "scores_matrix": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.020999999716877937,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.6919999718666077,
+        0.024000000208616257
+      ],
+      [
+        0.0,
+        0.0,
+        0.8930000066757202,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.9919999837875366,
+        0.0
+      ],
+      [
+        0.07599999755620956,
+        0.9810000061988831,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "aruco_detection": {
+    "detected_count": 4,
+    "markers": [
+      {
+        "aruco_id": 0,
+        "square": "g4",
+        "piece_color": "white",
+        "piece_type": "P",
+        "fen_symbol": "P",
+        "label": "White Pawn a",
+        "center_px": [
+          650.18,
+          449.49
+        ],
+        "base_center_px": [
+          654.65,
+          430.95
+        ],
+        "center_raw_px": [
+          763.43,
+          576.6
+        ],
+        "base_center_raw_px": [
+          765.45,
+          569.6
+        ],
+        "confidence": 0.828,
+        "orientation_deg": 12.23
+      },
+      {
+        "aruco_id": 1,
+        "square": "g6",
+        "piece_color": "white",
+        "piece_type": "P",
+        "fen_symbol": "P",
+        "label": "White Pawn b",
+        "center_px": [
+          669.78,
+          226.63
+        ],
+        "base_center_px": [
+          673.19,
+          220.24
+        ],
+        "center_raw_px": [
+          774.91,
+          492.56
+        ],
+        "base_center_raw_px": [
+          776.29,
+          490.22
+        ],
+        "confidence": 1.0,
+        "orientation_deg": -133.01
+      },
+      {
+        "aruco_id": 30,
+        "square": "c5",
+        "piece_color": "black",
+        "piece_type": "Q",
+        "fen_symbol": "q",
+        "label": "Black Queen",
+        "center_px": [
+          232.43,
+          341.77
+        ],
+        "base_center_px": [
+          259.7,
+          329.1
+        ],
+        "center_raw_px": [
+          609.84,
+          527.96
+        ],
+        "base_center_raw_px": [
+          620.35,
+          523.65
+        ],
+        "confidence": 1.0,
+        "orientation_deg": 117.03
+      },
+      {
+        "aruco_id": 31,
+        "square": "b3",
+        "piece_color": "black",
+        "piece_type": "K",
+        "fen_symbol": "k",
+        "label": "Black King",
+        "center_px": [
+          123.31,
+          554.27
+        ],
+        "base_center_px": [
+          156.52,
+          530.01
+        ],
+        "center_raw_px": [
+          563.12,
+          607.46
+        ],
+        "base_center_raw_px": [
+          576.34,
+          598.67
+        ],
+        "confidence": 1.0,
+        "orientation_deg": 49.76
+      }
+    ],
+    "aruco_id_grid": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1,
+        null
+      ],
+      [
+        null,
+        null,
+        30,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0,
+        null
+      ],
+      [
+        null,
+        31,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "board_state": {
+    "fen": "8/8/6P1/2q5/6P1/1k6/8/8 w - - 0 1",
+    "piece_grid": [
+      [
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        "."
+      ],
+      [
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        "."
+      ],
+      [
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        "P",
+        "."
+      ],
+      [
+        ".",
+        ".",
+        "q",
+        ".",
+        ".",
+        ".",
+        ".",
+        "."
+      ],
+      [
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        "P",
+        "."
+      ],
+      [
+        ".",
+        "k",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        "."
+      ],
+      [
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        "."
+      ],
+      [
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        "."
+      ]
+    ],
+    "squares": {
+      "g4": {
+        "aruco_id": 0,
+        "color": "white",
+        "piece_type": "P",
+        "fen_symbol": "P",
+        "label": "White Pawn a",
+        "glyph": "\u2659",
+        "start_square": "a2",
+        "height_mm": 133.0,
+        "center_px": [
+          650.2,
+          449.5
+        ],
+        "base_center_px": [
+          654.6,
+          430.9
+        ],
+        "center_raw_px": [
+          763.43,
+          576.6
+        ],
+        "base_center_raw_px": [
+          765.45,
+          569.6
+        ],
+        "square_center_raw_px": [
+          763.35,
+          576.79
+        ],
+        "confidence": 0.8277
+      },
+      "g6": {
+        "aruco_id": 1,
+        "color": "white",
+        "piece_type": "P",
+        "fen_symbol": "P",
+        "label": "White Pawn b",
+        "glyph": "\u2659",
+        "start_square": "b2",
+        "height_mm": 133.0,
+        "center_px": [
+          669.8,
+          226.6
+        ],
+        "base_center_px": [
+          673.2,
+          220.2
+        ],
+        "center_raw_px": [
+          774.91,
+          492.56
+        ],
+        "base_center_raw_px": [
+          776.29,
+          490.22
+        ],
+        "square_center_raw_px": [
+          767.16,
+          500.97
+        ],
+        "confidence": 1.0
+      },
+      "c5": {
+        "aruco_id": 30,
+        "color": "black",
+        "piece_type": "Q",
+        "fen_symbol": "q",
+        "label": "Black Queen",
+        "glyph": "\u265b",
+        "start_square": "d8",
+        "height_mm": 148.0,
+        "center_px": [
+          232.4,
+          341.8
+        ],
+        "base_center_px": [
+          259.7,
+          329.1
+        ],
+        "center_raw_px": [
+          609.84,
+          527.96
+        ],
+        "base_center_raw_px": [
+          620.35,
+          523.65
+        ],
+        "square_center_raw_px": [
+          616.2,
+          531.41
+        ],
+        "confidence": 1.0
+      },
+      "b3": {
+        "aruco_id": 31,
+        "color": "black",
+        "piece_type": "K",
+        "fen_symbol": "k",
+        "label": "Black King",
+        "glyph": "\u265a",
+        "start_square": "e8",
+        "height_mm": 157.0,
+        "center_px": [
+          123.3,
+          554.3
+        ],
+        "base_center_px": [
+          156.5,
+          530.0
+        ],
+        "center_raw_px": [
+          563.12,
+          607.46
+        ],
+        "base_center_raw_px": [
+          576.34,
+          598.67
+        ],
+        "square_center_raw_px": [
+          573.32,
+          606.28
+        ],
+        "confidence": 1.0
+      }
+    }
+  },
+  "generated_files": {
+    "rectified_clean": "/Users/sam_bolanowski/Documents/UNI_ROBOTICS/ua_master_robotics/chess_irb120_ws/src/chess_irb120/test/results/test_aruco/rectified_board_800x800_clean.png",
+    "rectified_annotated": "/Users/sam_bolanowski/Documents/UNI_ROBOTICS/ua_master_robotics/chess_irb120_ws/src/chess_irb120/test/results/test_aruco/rectified_board_800x800_occupancy.png",
+    "padded_aruco_offset": "/Users/sam_bolanowski/Documents/UNI_ROBOTICS/ua_master_robotics/chess_irb120_ws/src/chess_irb120/test/results/test_aruco/padded_aruco_offset.png",
+    "dashboard": "/Users/sam_bolanowski/Documents/UNI_ROBOTICS/ua_master_robotics/chess_irb120_ws/src/chess_irb120/test/results/test_aruco/board_dashboard.png",
+    "aruco_dashboard": "/Users/sam_bolanowski/Documents/UNI_ROBOTICS/ua_master_robotics/chess_irb120_ws/src/chess_irb120/test/results/test_aruco/aruco_dashboard.png"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "case_info": {
+    "id": "case_b_yaw_plus20",
+    "name": "Case B: Tilted Left (+20.0°)",
+    "center_mm": [
+      335.0,
+      -45.0
+    ],
+    "angle_deg": 20.0,
+    "uci_move": "d7d5",
+    "is_capture": false,
+    "desc": "Black queen's pawn advance d7 -> d5 with counter-clockwise rotated board",
+    "fen": "3qk3/3p4/8/8/3PP3/8/8/4K3 b - - 0 1",
+    "pieces": {
+      "d7": {
+        "aruco_id": 19,
+        "name": "Black Pawn",
+        "type": "p",
+        "color": "black",
+        "height_mm": 133.0
+      },
+      "d8": {
+        "aruco_id": 30,
+        "name": "Black Queen",
+        "type": "q",
+        "color": "black",
+        "height_mm": 150.0
+      },
+      "e8": {
+        "aruco_id": 31,
+        "name": "Black King",
+        "type": "k",
+        "color": "black",
+        "height_mm": 157.0
+      },
+      "e4": {
+        "aruco_id": 4,
+        "name": "White Pawn",
+        "type": "P",
+        "color": "white",
+        "height_mm": 133.0
+      },
+      "d4": {
+        "aruco_id": 3,
+        "name": "White Pawn",
+        "type": "P",
+        "color": "white",
+        "height_mm": 133.0
+      },
+      "e1": {
+        "aruco_id": 15,
+        "name": "White King",
+        "type": "K",
+        "color": "white",
+        "height_mm": 157.0
+      }
+    }
+  },
+  "calibration": {
+    "detected_aruco_ids": [
+      60,
+      61,
+      62,
+      63
+    ],
+    "rmse_mm": 9.808446557297572e-06,
+    "detected_corners_px": {
+      "60": [
+        479.4276123046875,
+        141.1808624267578
+      ],
+      "61": [
+        807.2931518554688,
+        134.9288330078125
+      ],
+      "62": [
+        843.8355102539062,
+        602.3831176757812
+      ],
+      "63": [
+        446.2761535644531,
+        607.548095703125
+      ]
+    }
+  },
+  "payload": {
+    "uci_move": "d7d5",
+    "is_capture": false,
+    "num_motions": 1,
+    "motions": [
+      {
+        "motion_index": 1,
+        "motion_type": "move",
+        "action_description": "Black queen's pawn advance d7 -> d5 with counter-clockwise rotated board",
+        "piece_name": "Black Pawn",
+        "piece_type": "p",
+        "piece_color": "black",
+        "piece_height_mm": 133.0,
+        "from_square": "d7",
+        "to_square": "d5",
+        "from_raw_px": [
+          693.92,
+          320.07
+        ],
+        "to_raw_px": [
+          666.25,
+          369.67
+        ],
+        "from_robot_xyz_mm": [
+          349.56,
+          44.02,
+          254.28
+        ],
+        "to_robot_xyz_mm": [
+          324.96,
+          -23.59,
+          187.78
+        ]
+      }
+    ],
+    "from_robot_xyz_mm": [
+      349.56,
+      44.02,
+      254.28
+    ],
+    "to_robot_xyz_mm": [
+      324.96,
+      -23.59,
+      187.78
+    ]
+  },
+  "timestamp": "2026-12-23T10:34:28.866278"
+}

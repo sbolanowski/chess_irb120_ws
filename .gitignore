@@ -1,0 +1,50 @@
+# ==============================================================================
+# GITIGNORE - chess_irb120_ws (ROS 2 Jazzy Workspace)
+# ==============================================================================
+
+# ROS 2 / colcon build and install artifacts
+build/
+install/
+log/
+*.log
+
+# Python cache and virtual environments
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+ENV/
+
+# Local environment overrides (keep .env.example tracked)
+.env
+.env*.local
+
+# Frontend (Next.js / Node)
+node_modules/
+.next/
+front/out/
+
+# Local binaries and executables
+bin/
+*.so
+
+# IDE and operating system configuration files
+.vscode/
+.idea/
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+*.swp
+*.swo
+*~
+
+# Temporary visual test outputs
+/tmp/
+*.tmp

@@ -1,0 +1,55 @@
+# ==============================================================================
+# Optional Full Docker Stack for chess_irb120_ws
+# Launches:
+#   1. ros2-chess  : All ROS 2 Jazzy chess nodes + Stockfish + web_bridge_node (:8090)
+#   2. chess-front : Next.js 14 Web HMI Dashboard (:3000)
+#
+# Quick start:
+#   docker compose up --build
+#   VISION_MODE=aruco CAMERA_MODE=ip docker compose up --build
+#   docker compose up --build ros2-chess        # ROS 2 nodes only
+# ==============================================================================
+
+services:
+  ros2-chess:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: chess-irb120-ros2:jazzy
+    container_name: chess-irb120-ros2
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - VISION_MODE=${VISION_MODE:-aruco}
+      - CAMERA_MODE=${CAMERA_MODE:-mock}
+      - WEB_BRIDGE_PORT=${WEB_BRIDGE_PORT:-8090}
+      - MOCK_VIDEO_PATH=${MOCK_VIDEO_PATH:-}
+      - ROS_DOMAIN_ID=${ROS_DOMAIN_ID:-0}
+    ports:
+      - "${WEB_BRIDGE_PORT:-8090}:${WEB_BRIDGE_PORT:-8090}"
+    volumes:
+      - ./media:/ws/media
+      - ./table_calibration.json:/ws/table_calibration.json
+      - ./log:/ws/log
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
+
+  chess-front:
+    build:
+      context: ./front
+      dockerfile: Dockerfile
+    image: chess-irb120-front:latest
+    container_name: chess-irb120-front
+    depends_on:
+      ros2-chess:
+        condition: service_healthy
+    ports:
+      - "${FRONTEND_PORT:-3000}:3000"
+    environment:
+      - NEXT_PUBLIC_BRIDGE_URL=${NEXT_PUBLIC_BRIDGE_URL:-http://localhost:8090}
+      - NEXT_PUBLIC_WEBCAM_IP_URL=${WEBCAM_IP_URL:-http://172.27.184.222:8080/video}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped

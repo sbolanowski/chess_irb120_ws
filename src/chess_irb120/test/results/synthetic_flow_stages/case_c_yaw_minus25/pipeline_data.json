@@ -1,0 +1,145 @@
+{
+  "case_info": {
+    "id": "case_c_yaw_minus25",
+    "name": "Case C: Tilted Right (-25.0°) with Capture",
+    "center_mm": [
+      335.0,
+      45.0
+    ],
+    "angle_deg": -25.0,
+    "uci_move": "d5e4",
+    "is_capture": true,
+    "desc": "Black knight on d5 captures white pawn on e4 (2 sub-motions)",
+    "fen": "4k3/8/8/3n4/4P3/8/8/4K3 b - - 0 1",
+    "pieces": {
+      "d5": {
+        "aruco_id": 18,
+        "name": "Black Knight",
+        "type": "n",
+        "color": "black",
+        "height_mm": 143.0
+      },
+      "e8": {
+        "aruco_id": 31,
+        "name": "Black King",
+        "type": "k",
+        "color": "black",
+        "height_mm": 157.0
+      },
+      "e4": {
+        "aruco_id": 4,
+        "name": "White Pawn",
+        "type": "P",
+        "color": "white",
+        "height_mm": 133.0
+      },
+      "e1": {
+        "aruco_id": 15,
+        "name": "White King",
+        "type": "K",
+        "color": "white",
+        "height_mm": 157.0
+      }
+    }
+  },
+  "calibration": {
+    "detected_aruco_ids": [
+      60,
+      61,
+      62,
+      63
+    ],
+    "rmse_mm": 9.808446557297572e-06,
+    "detected_corners_px": {
+      "60": [
+        479.4276123046875,
+        141.1808624267578
+      ],
+      "61": [
+        807.2931518554688,
+        134.9288330078125
+      ],
+      "62": [
+        843.8355102539062,
+        602.3831176757812
+      ],
+      "63": [
+        446.2761535644531,
+        607.548095703125
+      ]
+    }
+  },
+  "payload": {
+    "uci_move": "d5e4",
+    "is_capture": true,
+    "num_motions": 2,
+    "motions": [
+      {
+        "motion_index": 1,
+        "motion_type": "eliminate",
+        "action_description": "Remove White Pawn from e4 to discard zone",
+        "piece_name": "White Pawn",
+        "piece_type": "P",
+        "piece_color": "white",
+        "piece_height_mm": 133.0,
+        "from_square": "e4",
+        "to_square": "discard",
+        "from_raw_px": [
+          705.55,
+          326.58
+        ],
+        "to_raw_px": null,
+        "from_robot_xyz_mm": [
+          359.6,
+          34.57,
+          254.28
+        ],
+        "to_robot_xyz_mm": [
+          200.0,
+          -250.0,
+          40.0
+        ]
+      },
+      {
+        "motion_index": 2,
+        "motion_type": "move",
+        "action_description": "Move Black Knight from d5 to e4",
+        "piece_name": "Black Knight",
+        "piece_type": "n",
+        "piece_color": "black",
+        "piece_height_mm": 143.0,
+        "from_square": "d5",
+        "to_square": "e4",
+        "from_raw_px": [
+          650.79,
+          315.25
+        ],
+        "to_raw_px": [
+          705.55,
+          326.58
+        ],
+        "from_robot_xyz_mm": [
+          311.83,
+          52.08,
+          259.28
+        ],
+        "to_robot_xyz_mm": [
+          359.6,
+          34.57,
+          187.78
+        ]
+      }
+    ],
+    "from_robot_xyz_mm": [
+      311.83,
+      52.08,
+      259.28
+    ],
+    "to_robot_xyz_mm": [
+      359.6,
+      34.57,
+      187.78
+    ]
+  },
+  "timestamp": "2026-12-23T10:34:29.106901"
+}

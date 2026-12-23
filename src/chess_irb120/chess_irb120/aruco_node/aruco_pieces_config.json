@@ -1,0 +1,258 @@
+{
+  "0": {
+    "color": "white",
+    "piece_type": "P",
+    "start_square": "a2",
+    "label": "White Pawn a",
+    "glyph": "♙",
+    "height_mm": 133.0
+  },
+  "1": {
+    "color": "white",
+    "piece_type": "P",
+    "start_square": "b2",
+    "label": "White Pawn b",
+    "glyph": "♙",
+    "height_mm": 133.0
+  },
+  "2": {
+    "color": "white",
+    "piece_type": "B",
+    "start_square": "c1",
+    "label": "White Bishop (c-side)",
+    "glyph": "♗",
+    "height_mm": 147.0
+  },
+  "3": {
+    "color": "white",
+    "piece_type": "P",
+    "start_square": "d2",
+    "label": "White Pawn d",
+    "glyph": "♙",
+    "height_mm": 133.0
+  },
+  "4": {
+    "color": "white",
+    "piece_type": "P",
+    "start_square": "e2",
+    "label": "White Pawn e",
+    "glyph": "♙",
+    "height_mm": 133.0
+  },
+  "5": {
+    "color": "white",
+    "piece_type": "P",
+    "start_square": "f2",
+    "label": "White Pawn f",
+    "glyph": "♙",
+    "height_mm": 133.0
+  },
+  "6": {
+    "color": "white",
+    "piece_type": "P",
+    "start_square": "g2",
+    "label": "White Pawn g",
+    "glyph": "♙",
+    "height_mm": 133.0
+  },
+  "7": {
+    "color": "white",
+    "piece_type": "P",
+    "start_square": "h2",
+    "label": "White Pawn h",
+    "glyph": "♙",
+    "height_mm": 133.0
+  },
+  "8": {
+    "color": "white",
+    "piece_type": "R",
+    "start_square": "a1",
+    "label": "White Rook (a-side)",
+    "glyph": "♖",
+    "height_mm": 139.0
+  },
+  "9": {
+    "color": "white",
+    "piece_type": "R",
+    "start_square": "h1",
+    "label": "White Rook (h-side)",
+    "glyph": "♖",
+    "height_mm": 139.0
+  },
+  "10": {
+    "color": "white",
+    "piece_type": "N",
+    "start_square": "b1",
+    "label": "White Knight (b-side)",
+    "glyph": "♘",
+    "height_mm": 143.0
+  },
+  "11": {
+    "color": "white",
+    "piece_type": "N",
+    "start_square": "g1",
+    "label": "White Knight (g-side)",
+    "glyph": "♘",
+    "height_mm": 143.0
+  },
+  "12": {
+    "color": "white",
+    "piece_type": "P",
+    "start_square": "c2",
+    "label": "White Pawn c",
+    "glyph": "♙",
+    "height_mm": 133.0
+  },
+  "13": {
+    "color": "white",
+    "piece_type": "B",
+    "start_square": "f1",
+    "label": "White Bishop (f-side)",
+    "glyph": "♗",
+    "height_mm": 147.0
+  },
+  "14": {
+    "color": "white",
+    "piece_type": "Q",
+    "start_square": "d1",
+    "label": "White Queen",
+    "glyph": "♕",
+    "height_mm": 148.0
+  },
+  "15": {
+    "color": "white",
+    "piece_type": "K",
+    "start_square": "e1",
+    "label": "White King",
+    "glyph": "♔",
+    "height_mm": 157.0
+  },
+  "16": {
+    "color": "black",
+    "piece_type": "P",
+    "start_square": "a7",
+    "label": "Black Pawn a",
+    "glyph": "♟",
+    "height_mm": 133.0
+  },
+  "17": {
+    "color": "black",
+    "piece_type": "P",
+    "start_square": "b7",
+    "label": "Black Pawn b",
+    "glyph": "♟",
+    "height_mm": 133.0
+  },
+  "18": {
+    "color": "black",
+    "piece_type": "P",
+    "start_square": "c7",
+    "label": "Black Pawn c",
+    "glyph": "♟",
+    "height_mm": 133.0
+  },
+  "19": {
+    "color": "black",
+    "piece_type": "P",
+    "start_square": "d7",
+    "label": "Black Pawn d",
+    "glyph": "♟",
+    "height_mm": 133.0
+  },
+  "20": {
+    "color": "black",
+    "piece_type": "P",
+    "start_square": "e7",
+    "label": "Black Pawn e",
+    "glyph": "♟",
+    "height_mm": 133.0
+  },
+  "21": {
+    "color": "black",
+    "piece_type": "P",
+    "start_square": "f7",
+    "label": "Black Pawn f",
+    "glyph": "♟",
+    "height_mm": 133.0
+  },
+  "22": {
+    "color": "black",
+    "piece_type": "P",
+    "start_square": "g7",
+    "label": "Black Pawn g",
+    "glyph": "♟",
+    "height_mm": 133.0
+  },
+  "23": {
+    "color": "black",
+    "piece_type": "P",
+    "start_square": "h7",
+    "label": "Black Pawn h",
+    "glyph": "♟",
+    "height_mm": 133.0
+  },
+  "24": {
+    "color": "black",
+    "piece_type": "R",
+    "start_square": "a8",
+    "label": "Black Rook (a-side)",
+    "glyph": "♜",
+    "height_mm": 139.0
+  },
+  "25": {
+    "color": "black",
+    "piece_type": "R",
+    "start_square": "h8",
+    "label": "Black Rook (h-side)",
+    "glyph": "♜",
+    "height_mm": 139.0
+  },
+  "26": {
+    "color": "black",
+    "piece_type": "N",
+    "start_square": "b8",
+    "label": "Black Knight (b-side)",
+    "glyph": "♞",
+    "height_mm": 143.0
+  },
+  "27": {
+    "color": "black",
+    "piece_type": "N",
+    "start_square": "g8",
+    "label": "Black Knight (g-side)",
+    "glyph": "♞",
+    "height_mm": 143.0
+  },
+  "28": {
+    "color": "black",
+    "piece_type": "B",
+    "start_square": "c8",
+    "label": "Black Bishop (c-side)",
+    "glyph": "♝",
+    "height_mm": 147.0
+  },
+  "29": {
+    "color": "black",
+    "piece_type": "B",
+    "start_square": "f8",
+    "label": "Black Bishop (f-side)",
+    "glyph": "♝",
+    "height_mm": 147.0
+  },
+  "30": {
+    "color": "black",
+    "piece_type": "Q",
+    "start_square": "d8",
+    "label": "Black Queen",
+    "glyph": "♛",
+    "height_mm": 148.0
+  },
+  "31": {
+    "color": "black",
+    "piece_type": "K",
+    "start_square": "e8",
+    "label": "Black King",
+    "glyph": "♚",
+    "height_mm": 157.0
+  }
+}

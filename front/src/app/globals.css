@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground: #d6fff0;
+  --background: #030706;
+  --neon: #2bffb2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  color: var(--foreground);
+  background-color: var(--background);
+  font-family: "JetBrains Mono", "Fira Code", "SF Mono", Menlo, Monaco, Consolas,
+    "Liberation Mono", monospace;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Clean dark matte background without glows */
+.cyber-void-bg {
+  background-color: #030706;
+}
+
+/* Clean scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(43, 255, 178, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(43, 255, 178, 0.55);
+}

@@ -1,0 +1,133 @@
+{
+  "case_info": {
+    "id": "case_a_yaw_0",
+    "name": "Case A: Orthogonal Centered (0.0°)",
+    "center_mm": [
+      335.0,
+      0.0
+    ],
+    "angle_deg": 0.0,
+    "uci_move": "e7e5",
+    "is_capture": false,
+    "desc": "Black pawn opening e7 -> e5",
+    "fen": "4k3/4p3/8/3n4/3PP3/8/8/4K3 b - - 0 1",
+    "pieces": {
+      "e7": {
+        "aruco_id": 20,
+        "name": "Black Pawn",
+        "type": "p",
+        "color": "black",
+        "height_mm": 133.0
+      },
+      "e8": {
+        "aruco_id": 31,
+        "name": "Black King",
+        "type": "k",
+        "color": "black",
+        "height_mm": 157.0
+      },
+      "d5": {
+        "aruco_id": 18,
+        "name": "Black Knight",
+        "type": "n",
+        "color": "black",
+        "height_mm": 143.0
+      },
+      "e4": {
+        "aruco_id": 4,
+        "name": "White Pawn",
+        "type": "P",
+        "color": "white",
+        "height_mm": 133.0
+      },
+      "d4": {
+        "aruco_id": 3,
+        "name": "White Pawn",
+        "type": "P",
+        "color": "white",
+        "height_mm": 133.0
+      },
+      "e1": {
+        "aruco_id": 15,
+        "name": "White King",
+        "type": "K",
+        "color": "white",
+        "height_mm": 157.0
+      }
+    }
+  },
+  "calibration": {
+    "detected_aruco_ids": [
+      60,
+      61,
+      62,
+      63
+    ],
+    "rmse_mm": 9.808446557297572e-06,
+    "detected_corners_px": {
+      "60": [
+        479.4276123046875,
+        141.1808624267578
+      ],
+      "61": [
+        807.2931518554688,
+        134.9288330078125
+      ],
+      "62": [
+        843.8355102539062,
+        602.3831176757812
+      ],
+      "63": [
+        446.2761535644531,
+        607.548095703125
+      ]
+    }
+  },
+  "payload": {
+    "uci_move": "e7e5",
+    "is_capture": false,
+    "num_motions": 1,
+    "motions": [
+      {
+        "motion_index": 1,
+        "motion_type": "move",
+        "action_description": "Black pawn opening e7 -> e5",
+        "piece_name": "Black Pawn",
+        "piece_type": "p",
+        "piece_color": "black",
+        "piece_height_mm": 133.0,
+        "from_square": "e7",
+        "to_square": "e5",
+        "from_raw_px": [
+          697.99,
+          288.81
+        ],
+        "to_raw_px": [
+          699.05,
+          339.87
+        ],
+        "from_robot_xyz_mm": [
+          353.7,
+          88.29,
+          254.28
+        ],
+        "to_robot_xyz_mm": [
+          353.68,
+          16.28,
+          187.78
+        ]
+      }
+    ],
+    "from_robot_xyz_mm": [
+      353.7,
+      88.29,
+      254.28
+    ],
+    "to_robot_xyz_mm": [
+      353.68,
+      16.28,
+      187.78
+    ]
+  },
+  "timestamp": "2026-12-23T10:34:28.578575"
+}
